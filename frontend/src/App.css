@@ -1,0 +1,20 @@
+body {
+  color: var(--crema);
+  background: var(--verde-950);
+}
+
+.panel-cristal {
+  background: rgba(255,255,255,0.07);
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+  backdrop-filter: blur(16px) saturate(140%);
+  border: 1px solid rgba(218,241,222,0.16);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra-suave), inset 0 1px 0 rgba(255,255,255,0.12);
+}
+
+.contenedor-tarjeta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 1.5rem;
+  padding: 1.3rem;
+}
